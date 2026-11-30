@@ -1,12 +1,21 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 export default function Cards(props) {
+
+  
+  const [likes, setLikes] = useState(0);
+  const [quantity, setQuantity] = useState(1);
+
   return (
     <div className="card-wrapper">
       <div className="product">
         <div className="product-inner">
           <div className="front">
-            <img src={`./images/${props.image}`} alt="Product" className="product-img" />
+            <img
+              src={`${process.env.PUBLIC_URL}/images/${props.image}`}
+              alt="Product"
+              className="product-img"
+            />
 
             <div className="product-info-bar">
               <div className="left-info">
@@ -34,20 +43,55 @@ export default function Cards(props) {
               </ul>
               <span>(3 star rating)</span>
             </div>
+
             <h4>sex:</h4>
             <ul className="size">
               <li>male</li>
               <li>female</li>
             </ul>
-            <br />
+
             <hr />
-            <p style={{ margin: '10px 0px', color: 'gray', wordBreak: 'break-all' }}>
+            <p className="product-desc">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi
               neque quod asperiores ullam accusantium nesciunt nihil. Velit
               quae facilis ut iste tenetur
             </p>
             <hr />
-            <button className="productbutton">ADD TO CART</button>
+
+            <div className="quantity-box">
+
+              <div className="qty-controls">
+                <button type="button" className="qty-btn"
+                  onClick={() => {
+                    if (quantity > 1) setQuantity(quantity - 1);
+                  }}
+                >-</button>
+
+                <span className="qty-value">{quantity}</span>
+
+                <button type="button"className="qty-btn"
+                  onClick={() => setQuantity(quantity + 1)}
+                >+</button>
+              </div>
+
+              <span className="total-price">Total: {Number(props.price) * quantity}</span>
+
+            </div>
+
+            <div className="back-actions">
+              <button
+                // عملت اسم الكلاس متغير لايك و لايكد لان في ستايل رح يتغير
+                type="button"
+                className={`like-btn ${likes > 0 ? 'liked' : ''}`}
+                onClick={() => setLikes((prev) => prev + 1)}
+              >
+                <i className="fa fa-heart"></i> Like {likes}
+              </button>
+
+              <button type="button" className="productbutton">
+                ADD TO CART
+              </button>
+            </div>
           </div>
         </div>
       </div>

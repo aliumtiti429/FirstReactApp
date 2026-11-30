@@ -186,3 +186,109 @@
 .productbutton:hover {
   background-color: #374151;
 }
+
+.back-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.like-btn {
+  padding: 11px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #374151;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.like-btn:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+  background-color: #fef2f2;
+}
+
+.like-btn.liked {
+  border-color: #ef4444;
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+.like-btn.liked:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+}
+
+/* اجعل زر الإضافة للسلة يأخذ المساحة المتبقية بجانبه */
+.back-actions .productbutton {
+  flex: 1;
+}
+
+
+/* -------------------------------------------------------------- */
+.product-desc {
+  margin: 6px 0;
+  color: #6b7280;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* صف التحكم بالكمية والسعر الإجمالي */
+.quantity-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #f9fafb;
+  color: #111827;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
+
+.qty-btn:hover:not(:disabled) {
+  background-color: #e5e7eb;
+}
+
+.qty-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.qty-value {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #111827;
+  min-width: 18px;
+  text-align: center;
+}
+
+.total-price {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #111827;
+}

@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/FirstReactApp/static/css/main.cb0134cf.css",
-    "main.js": "/FirstReactApp/static/js/main.9d6404c7.js",
+    "main.css": "/FirstReactApp/static/css/main.c129063c.css",
+    "main.js": "/FirstReactApp/static/js/main.e695d484.js",
     "index.html": "/FirstReactApp/index.html",
-    "main.cb0134cf.css.map": "/FirstReactApp/static/css/main.cb0134cf.css.map",
-    "main.9d6404c7.js.map": "/FirstReactApp/static/js/main.9d6404c7.js.map"
+    "main.c129063c.css.map": "/FirstReactApp/static/css/main.c129063c.css.map",
+    "main.e695d484.js.map": "/FirstReactApp/static/js/main.e695d484.js.map"
   },
   "entrypoints": [
-    "static/css/main.cb0134cf.css",
-    "static/js/main.9d6404c7.js"
+    "static/css/main.c129063c.css",
+    "static/js/main.e695d484.js"
   ]
 }
